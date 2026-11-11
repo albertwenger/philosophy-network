@@ -6,17 +6,17 @@ Checks cover record-folder requirements, metadata and IDs, local links and ancho
 
 | Record type | Count |
 | --- | ---: |
-| concept | 64 |
-| person | 29 |
-| proposal | 116 |
-| source | 41 |
+| concept | 72 |
+| person | 43 |
+| proposal | 171 |
+| source | 58 |
 
-Declared senses: 180.
+Declared senses: 261.
 
 | Text counted | Minimum words | Median words | Maximum words |
 | --- | ---: | ---: | ---: |
-| Short version | 6 | 12 | 20 |
-| Short version with context and limits | 19 | 43 | 72 |
+| Short version | 6 | 13 | 20 |
+| Short version with context and limits | 19 | 52 | 72 |
 
 Counts cover only the named sections, excluding metadata, source excerpts, reasoning, concept pages, and other linked context. They do not measure reader effort or show that meaning has been preserved.
 
@@ -26,69 +26,77 @@ Each proposal is counted once per concept, even when it uses several senses. Con
 
 | Concept | Distinct proposals | Contributors |
 | --- | ---: | ---: |
-| Alienation | 2 | 1 |
+| Alienation | 3 | 2 |
 | Art | 3 | 2 |
-| Authority | 3 | 3 |
+| Authority | 5 | 5 |
 | Beauty | 3 | 2 |
 | Being | 2 | 2 |
-| Belief | 2 | 2 |
+| Belief | 3 | 3 |
 | Care | 4 | 2 |
 | Causation | 3 | 2 |
-| Certainty | 3 | 2 |
-| Change | 2 | 2 |
-| Community | 4 | 3 |
-| Compassion | 2 | 1 |
+| Certainty | 4 | 3 |
+| Change | 3 | 3 |
+| Community | 5 | 4 |
+| Compassion | 3 | 2 |
 | Concept | 3 | 3 |
 | Consciousness | 3 | 3 |
-| Democracy | 3 | 2 |
-| Desire | 4 | 4 |
+| Death | 4 | 4 |
+| Democracy | 5 | 4 |
+| Desire | 5 | 5 |
 | Dignity | 3 | 2 |
-| Doubt | 3 | 3 |
-| Education | 10 | 6 |
+| Doubt | 5 | 5 |
+| Education | 11 | 7 |
 | Embodiment | 3 | 3 |
 | Emotion | 3 | 2 |
 | End | 5 | 3 |
-| Equality | 6 | 4 |
-| Experience | 3 | 2 |
-| Freedom | 5 | 3 |
-| Habit | 4 | 3 |
+| Equality | 10 | 8 |
+| Experience | 4 | 3 |
+| Freedom | 8 | 6 |
+| Friendship | 3 | 3 |
+| Habit | 5 | 4 |
 | Happiness | 3 | 2 |
 | Harm | 4 | 3 |
-| Human nature | 4 | 2 |
-| Humanity | 2 | 1 |
-| Inference | 3 | 1 |
-| Interpretation | 3 | 3 |
+| Human nature | 5 | 3 |
+| Humanity | 4 | 3 |
+| Inference | 5 | 3 |
+| Interpretation | 5 | 5 |
 | Judgment | 8 | 6 |
-| Justice | 4 | 2 |
-| Knowledge | 6 | 5 |
-| Labor | 3 | 2 |
+| Justice | 5 | 3 |
+| Knowledge | 8 | 7 |
+| Labor | 5 | 3 |
+| Love | 3 | 2 |
 | Meaning | 4 | 2 |
 | Middle | 3 | 3 |
 | Moral rightness | 3 | 2 |
-| Nature | 4 | 3 |
-| Obligation | 6 | 4 |
-| Opinion | 2 | 1 |
-| Perception | 5 | 5 |
+| Nature | 5 | 4 |
+| Obligation | 7 | 5 |
+| Opinion | 3 | 2 |
+| Perception | 6 | 6 |
 | Personhood | 3 | 2 |
-| Philosophy | 2 | 1 |
-| Piety | 2 | 1 |
+| Philosophy | 4 | 3 |
+| Piety | 4 | 3 |
 | Pleasure | 5 | 3 |
-| Power | 3 | 3 |
-| Progress | 2 | 2 |
+| Power | 4 | 4 |
+| Progress | 5 | 5 |
+| Race | 3 | 3 |
 | Reality | 2 | 2 |
-| Reason | 3 | 3 |
+| Reason | 4 | 4 |
 | Reciprocity | 3 | 2 |
-| Recognition | 2 | 1 |
+| Recognition | 3 | 2 |
+| Religion | 3 | 3 |
 | Responsibility | 4 | 4 |
-| Rights | 3 | 3 |
-| Self | 5 | 4 |
+| Rights | 4 | 4 |
+| Self | 6 | 5 |
 | Substance | 3 | 3 |
-| Sustainability | 3 | 1 |
+| Sustainability | 4 | 2 |
 | Technology | 3 | 2 |
+| Testimony | 3 | 3 |
 | Time | 3 | 2 |
-| Truth | 3 | 3 |
-| Universalization | 3 | 1 |
-| Usefulness | 3 | 3 |
-| Virtue | 7 | 4 |
+| Tradition | 3 | 3 |
+| Truth | 6 | 6 |
+| Universalization | 4 | 2 |
+| Usefulness | 5 | 5 |
+| Virtue | 8 | 5 |
+| Wisdom | 2 | 2 |
 
 Structural checks do not assess philosophical accuracy.

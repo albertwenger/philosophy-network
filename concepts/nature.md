@@ -2,12 +2,12 @@
 id: "concept.nature"
 type: "concept"
 status: "provisional"
-senses: {"spinoza": "the-common-order-of-natural-causes-spinoza", "kimmerer-gifts": "a-living-community-of-gift-relations-kimmerer", "haraway": "a-contested-division-between-organisms-and-machines-haraway", "kimmerer-moss": "living-systems-as-teachers-of-limits-kimmerer"}
+senses: {"spinoza": "the-common-order-of-natural-causes-spinoza", "kimmerer-gifts": "a-living-community-of-gift-relations-kimmerer", "haraway": "a-contested-division-between-organisms-and-machines-haraway", "kimmerer-moss": "living-systems-as-teachers-of-limits-kimmerer", "tagore": "a-whole-to-which-we-are-related-tagore"}
 ---
 
 # Nature
 
-Nature can mean a common causal order, a community of living relations, or a boundary whose supposed purity is questioned.
+Nature can mean a common causal order, a community of living relations, a whole to which we are related, or a boundary whose supposed purity is questioned.
 
 ## The common order of natural causes ([Spinoza](../people/spinoza.md))
 
@@ -40,5 +40,13 @@ Moss communities considered as examples from which humans can learn about ecolog
 Related proposals:
 
 - [Learning persistence from moss communities](../proposals/p126-kimmerer-learning-from-moss.md)
+
+## A whole to which we are related ([Tagore](../people/tagore.md))
+
+The universal surroundings within which a person lives and to which they are truly related, as opposed to an alien arrangement to be subdued.
+
+Related proposals:
+
+- [Nature as related to us, not hostile](../proposals/p138-tagore-nature-as-related.md)
 
 [Network index](../INDEX.md)

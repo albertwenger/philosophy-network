@@ -2,12 +2,12 @@
 id: "concept.desire"
 type: "concept"
 status: "provisional"
-senses: {"spinoza": "a-persons-striving-toward-activity-spinoza", "kimmerer": "wanting-less-through-gratitude-kimmerer", "mill": "an-attachment-acquired-as-an-end-in-itself-mill", "epictetus": "wants-directed-toward-what-is-up-to-us-epictetus"}
+senses: {"spinoza": "a-persons-striving-toward-activity-spinoza", "kimmerer": "wanting-less-through-gratitude-kimmerer", "mill": "an-attachment-acquired-as-an-end-in-itself-mill", "epictetus": "wants-directed-toward-what-is-up-to-us-epictetus", "possessions": "love-of-possessions-as-a-snare-eastman"}
 ---
 
 # Desire
 
-Desire can name our striving to act, an attachment we cultivate, or a demand whose limits we can reconsider.
+Desire can name our striving to act, an attachment we cultivate, a demand whose limits we can reconsider, or a love of possessions to be resisted.
 
 ## A person’s striving toward activity ([Spinoza](../people/spinoza.md))
 
@@ -40,5 +40,13 @@ Desire disciplined so that another person’s control over external outcomes doe
 Related proposals:
 
 - [Desire can make us dependent on others](../proposals/p121-epictetus-desire-and-dependence.md)
+
+## Love of possessions as a snare ([Eastman](../people/eastman.md))
+
+Attachment to wealth and luxury, treated as a danger to the spirit that sharing keeps in check.
+
+Related proposals:
+
+- [Material progress is not the only measure](../proposals/p156-eastman-possessions-and-progress.md)
 
 [Network index](../INDEX.md)

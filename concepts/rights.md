@@ -2,12 +2,12 @@
 id: "concept.rights"
 type: "concept"
 status: "provisional"
-senses: {"reason": "claims-belonging-to-rational-moral-agents-wollstonecraft", "civic": "voting-and-civic-standing-du-bois", "communal": "individual-claims-within-communal-life-gyekye"}
+senses: {"reason": "claims-belonging-to-rational-moral-agents-wollstonecraft", "civic": "voting-and-civic-standing-du-bois", "communal": "individual-claims-within-communal-life-gyekye", "natural": "a-natural-right-too-plain-to-need-proof-douglass"}
 ---
 
 # Rights
 
-What claims should people have, and how do these connect to duties and social membership?
+What claims should people have, and how do these connect to duties, social membership, and what each person knows in their own case?
 
 ## Claims belonging to rational moral agents ([Wollstonecraft](../people/wollstonecraft.md))
 
@@ -32,5 +32,13 @@ Individual claims acknowledged within community, without necessarily overriding 
 Related proposals:
 
 - [Dignity supports rights within community](../proposals/p053-gyekye-dignity-rights.md)
+
+## A natural right too plain to need proof ([Douglass](../people/douglass.md))
+
+A natural right to freedom that everyone recognizes in their own case, so that arguing for it would insult the hearers’ understanding.
+
+Related proposals:
+
+- [No one needs proof that slavery is wrong for himself](../proposals/p130-douglass-right-to-liberty.md)
 
 [Network index](../INDEX.md)

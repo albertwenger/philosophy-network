@@ -19,6 +19,9 @@ The proposals interpret exchanges between speakers in Plato’s dialogues. A spe
 - [Knowledge requires reflection on sensation](../proposals/p065-plato-sensation-reflection.md)
 - [Opinion and what its objects are](../proposals/p066-plato-opinion-forms.md)
 - [What would service to the gods accomplish?](../proposals/p067-plato-service-piety.md)
+- [Not thinking one knows what one does not](../proposals/p178-plato-human-wisdom.md)
+- [The examined life](../proposals/p179-plato-examined-life.md)
+- [Death may be a good](../proposals/p180-plato-death-may-be-a-good.md)
 
 ## Sources
 
@@ -26,5 +29,6 @@ The proposals interpret exchanges between speakers in Plato’s dialogues. A spe
 - [Meno](../sources/plato-meno.md)
 - [Republic](../sources/plato-republic.md)
 - [Theaetetus](../sources/plato-theaetetus.md)
+- [Apology](../sources/plato-apology.md)
 
 [Network index](../INDEX.md)

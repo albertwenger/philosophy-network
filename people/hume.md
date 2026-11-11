@@ -20,6 +20,7 @@ David Hume (1711–1776) was a Scottish philosopher and historian. He explored h
 - [Substance and its supposed bearer](../proposals/p074-hume-substance-qualities.md)
 - [Reason can direct a motive without supplying it](../proposals/p075-hume-reason-motive.md)
 - [Doubt can discipline ordinary inquiry](../proposals/p095-hume-moderate-doubt.md)
+- [Trust in testimony rests on experience](../proposals/p182-hume-testimony.md)
 
 ## Sources
 

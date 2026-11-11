@@ -2,12 +2,12 @@
 id: "concept.habit"
 type: "concept"
 status: "provisional"
-senses: {"character": "character-formed-by-repeated-actions-aristotle", "capacity": "an-acquired-capacity-for-effective-action-dewey", "expectation": "expectations-formed-through-repeated-experience-hume"}
+senses: {"character": "character-formed-by-repeated-actions-aristotle", "capacity": "an-acquired-capacity-for-effective-action-dewey", "expectation": "expectations-formed-through-repeated-experience-hume", "identification": "constant-use-that-fixes-the-idea-of-a-self-śāntideva"}
 ---
 
 # Habit
 
-How does repetition shape character, capacities for action, and expectations about events?
+How does repetition shape character, capacities for action, expectations about events, and even the sense of being a self?
 
 ## Character formed by repeated actions ([Aristotle](../people/aristotle.md))
 
@@ -33,5 +33,13 @@ A propensity produced by repetition that carries the mind from one familiar even
 Related proposals:
 
 - [Habit carries expectation beyond experience](../proposals/p073-hume-custom-expectation.md)
+
+## Constant use that fixes the idea of a self ([Śāntideva](../people/santideva.md))
+
+Repetition through which a person comes to imagine the body as a self, and through which that identification could be retrained.
+
+Related proposals:
+
+- [The sense of “I” is a habit that can widen](../proposals/p147-santideva-habit-of-self.md)
 
 [Network index](../INDEX.md)

@@ -1,12 +1,14 @@
 # Next work
 
-## The 64-concept expansion
+## Expansion so far
 
-The milestone is complete: 64 concepts, 116 proposals, 29 contributors, and
-41 sources. Every concept has at least two distinct proposals, and 52 have
-three or more. The baseline contained 27 concepts, 30 proposals, 13 contributors,
-and 18 sources. See the [expansion review](EXPANSION-REVIEW.md) for findings and
-remaining gaps.
+Four waves are complete: 72 concepts, 171 proposals, 43 contributors, and
+58 sources. Every concept has at least two distinct proposals and draws on at
+least two contributors; 69 have three or more proposals. The baseline contained
+27 concepts, 30 proposals, 13 contributors, and 18 sources. The first three
+waves reached the 64-concept milestone; the fourth closed the contributor gaps
+that milestone left. See the [expansion review](EXPANSION-REVIEW.md) for
+findings and remaining gaps.
 
 A proposal can serve more than one concept when the cited passage actually uses
 the relevant senses. Multiple sense links from one proposal count only once for
@@ -23,10 +25,13 @@ an exhaustive classification of philosophy.
 | 1 | Habit, Human nature, Experience, Care, Compassion, Justice, Democracy, Power, Rights, Responsibility, Community, Personhood, Dignity | 40 | Cultivation, relationships, and social life; deepen existing ethical concepts |
 | 2 | Reality, Being, Substance, Change, Time, Perception, Consciousness, Embodiment, Reason, Truth, Belief, Doubt | 52 | Knowledge, mind, and reality; broaden philosophical and textual traditions |
 | 3 | Beauty, Art, Interpretation, Emotion, Desire, Happiness, Nature, Technology, Labor, Alienation, Progress, Sustainability | 64 | Art, work, and the environment; connect historical and contemporary perspectives |
+| 4 | Testimony, Tradition, Religion, Race, Love, Wisdom, Friendship, Death | 72 | Inherited belief, bonds, and belonging; a second contributor for every single-contributor concept |
 
-Each wave also deepened its related existing concepts. All 37 planned new
-concepts were retained; meanings and passage selections were refined during
-review.
+Each wave also deepened its related existing concepts. All 37 concepts planned
+for the first three waves were retained; meanings and passage selections were
+refined during review. The fourth wave was planned around contributor gaps, and
+its eight concepts were chosen because at least two contributors' inspected
+passages supported each.
 
 ## Progress
 
@@ -36,6 +41,7 @@ review.
 | Wave 1 | 40 | 57 | 17 | 22 |
 | Wave 2 | 52 | 88 | 22 | 31 |
 | Wave 3 | 64 | 116 | 29 | 41 |
+| Wave 4 | 72 | 171 | 43 | 58 |
 
 Wave 1 adds [Mencius](people/mencius.md), [Dewey](people/dewey.md),
 [Gyekye](people/gyekye.md), and [Tronto](people/tronto.md). All 23 concepts developed in
@@ -60,18 +66,42 @@ and [Donna Haraway](people/haraway.md). It reaches the coverage target across al
 The final review retained one shared Sustainability sense across three passages
 and two substantive proposals each for Alienation and Progress.
 
+Wave 4 adds [Frederick Douglass](people/douglass.md), [Olaudah Equiano](people/equiano.md),
+[Anna Julia Cooper](people/cooper.md), [Rabindranath Tagore](people/tagore.md),
+[Akṣapāda Gautama](people/gautama.md), [Śāntideva](people/santideva.md),
+[al-Ghazali](people/ghazali.md), [Averroes](people/averroes.md),
+[Charles Eastman](people/eastman.md), the [Instruction attributed to Ptahhotep](people/ptahhotep.md),
+[Ludwig Feuerbach](people/feuerbach.md), [Jane Addams](people/addams.md),
+[José Enrique Rodó](people/rodo.md), and [Olive Schreiner](people/schreiner.md).
+All ten concepts that previously drew on one contributor now have at least two,
+through these additions and through further passages from [Mill](people/mill.md),
+[Mencius](people/mencius.md), [Confucius](people/confucius.md), and [Plato](people/plato.md).
+Every new proposal quotes a public-domain edition. Two existing proposals gained
+a mapping that their quoted passages support: [Epictetus](people/epictetus.md) on
+Death and [Fricker](people/fricker.md) on Testimony. Existing interpretations and
+excerpts are unchanged.
+
 ## Next priorities
 
 - Read and use the expanded network before choosing another numerical target.
   Record concrete difficulties finding, comparing, or following passages.
-- Add another contributor to selected concepts that currently draw on only one,
-  especially Compassion, Recognition, Alienation, and Sustainability. The
-  [review](EXPANSION-REVIEW.md#breadth-and-remaining-gaps) lists all ten.
-- Deepen underrepresented traditions through multiple contributors and internal
-  disagreements, rather than treating any single author as representative.
-- Arrange independent review of selected interpretations, beginning with
-  translation-sensitive and cross-tradition comparisons. Use the existing
-  [source review template](templates/REVIEW.md).
+- Arrange independent review of the fourth wave first. It relies on early
+  translations from Sanskrit, Arabic, Egyptian, Chinese, and Spanish, several
+  of them abridged or dated, and on two authors' generalizations about their
+  own peoples. The [review](EXPANSION-REVIEW.md#fourth-wave-2026-11-11) lists
+  the passages most in need of a specialist reader.
+- Strengthen the 23 concepts that draw on exactly two contributors, beginning
+  with Being, Reality, and Wisdom, which also have only two proposals each.
+- Continue deepening underrepresented traditions through multiple contributors
+  and internal disagreements, rather than treating any single author as
+  representative. African, Indigenous, and Latin American thought are each
+  still carried by two or three contributors, and women are 8 of 43.
+- Decide how to cite works whose best public-domain text is not in English,
+  such as José Martí or Sor Juana Inés de la Cruz, before adding them. Edward
+  Wilmot Blyden and Ottobah Cugoano were set aside in this wave for lack of a
+  clean public-domain transcription.
+- Use the existing [source review template](templates/REVIEW.md) for every
+  independent review, and record disagreements with the draft interpretations.
 - Keep the four record types. Revisit the structure when actual reading or
   authoring reveals a problem that ordinary links and clearer senses cannot solve.
 
@@ -97,7 +127,7 @@ and two substantive proposals each for Alienation and Progress.
 ## Coverage verification
 
 The [structural report](STRUCTURAL-CHECK.md) lists distinct proposals and
-contributors for each concept. For the completed milestone, run:
+contributors for each concept. After each completed wave, run:
 
 ```bash
 python3 tools/check_network.py --min-proposals-per-concept 2 --report

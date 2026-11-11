@@ -2,12 +2,12 @@
 id: "concept.human-nature"
 type: "concept"
 status: "provisional"
-senses: {"goodness": "a-tendency-toward-goodness-that-can-be-damaged-mencius", "apparent": "apparent-nature-shaped-by-education-wollstonecraft"}
+senses: {"goodness": "a-tendency-toward-goodness-that-can-be-damaged-mencius", "apparent": "apparent-nature-shaped-by-education-wollstonecraft", "situation": "apparent-inferiority-traced-to-situation-equiano"}
 ---
 
 # Human nature
 
-Do failures of conduct show what people are by nature, or what has happened to their capacities?
+Do failures of conduct show what people are by nature, or what has happened to their capacities and circumstances?
 
 ## A tendency toward goodness that can be damaged ([Mencius](../people/mencius.md))
 
@@ -26,5 +26,13 @@ Traits presented as women’s nature that may instead arise from an education th
 Related proposals:
 
 - [Education and apparent nature](../proposals/p028-wollstonecraft-education.md)
+
+## Apparent inferiority traced to situation ([Equiano](../people/equiano.md))
+
+Capacities judged from people’s present condition, which the passage attributes to slavery, unfamiliar language, and lack of teaching and not to nature.
+
+Related proposals:
+
+- [Complexion is no measure of understanding](../proposals/p132-equiano-colour-and-understanding.md)
 
 [Network index](../INDEX.md)

@@ -6,7 +6,7 @@ attribution: "editorial-reconstruction"
 form: "argument"
 contributor: "person.fricker"
 source: "source.fricker-epistemic-injustice"
-relations: [{"type": "uses-sense", "target": "../concepts/authority.md#standing-as-a-credible-speaker-fricker", "status": "editorial-mapping"}, {"type": "uses-sense", "target": "../concepts/knowledge.md#knowledge-conveyed-through-testimony-fricker", "status": "editorial-mapping"}]
+relations: [{"type": "uses-sense", "target": "../concepts/authority.md#standing-as-a-credible-speaker-fricker", "status": "editorial-mapping"}, {"type": "uses-sense", "target": "../concepts/knowledge.md#knowledge-conveyed-through-testimony-fricker", "status": "editorial-mapping"}, {"type": "uses-sense", "target": "../concepts/testimony.md#a-speakers-word-given-more-or-less-credibility-fricker", "status": "editorial-mapping"}]
 ---
 
 # Prejudice can wrong a speaker as a knower
@@ -31,5 +31,6 @@ Passage: Introduction, pp. 1 and 4–5: testimonial injustice and the giver of k
 
 - [Authority: Standing as a credible speaker](../concepts/authority.md#standing-as-a-credible-speaker-fricker) ([Fricker](../people/fricker.md))
 - [Knowledge: Knowledge conveyed through testimony](../concepts/knowledge.md#knowledge-conveyed-through-testimony-fricker) ([Fricker](../people/fricker.md))
+- [Testimony: A speaker’s word given more or less credibility](../concepts/testimony.md#a-speakers-word-given-more-or-less-credibility-fricker) ([Fricker](../people/fricker.md))
 
 [Network index](../INDEX.md)

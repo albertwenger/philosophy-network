@@ -2,12 +2,12 @@
 id: "concept.justice"
 type: "concept"
 status: "provisional"
-senses: {"distribution": "proportionate-distribution-aristotle", "rectification": "correction-of-unequal-gains-and-losses-aristotle", "equity": "correction-of-an-overgeneral-law-aristotle", "caring": "a-democratic-requirement-for-care-tronto"}
+senses: {"distribution": "proportionate-distribution-aristotle", "rectification": "correction-of-unequal-gains-and-losses-aristotle", "equity": "correction-of-an-overgeneral-law-aristotle", "caring": "a-democratic-requirement-for-care-tronto", "hearing": "hearing-a-grievance-fully-ptahhotep"}
 ---
 
 # Justice
 
-These passages distinguish distribution, correction of injury, equitable judgment, and democratic commitments.
+These passages distinguish distribution, correction of injury, equitable judgment, democratic commitments, and the full hearing of a grievance.
 
 ## Proportionate distribution ([Aristotle](../people/aristotle.md))
 
@@ -40,5 +40,13 @@ A standard that care arrangements must meet alongside equality and freedom.
 Related proposals:
 
 - [Care must answer to democratic commitments](../proposals/p056-tronto-democratic-care.md)
+
+## Hearing a grievance fully ([Ptahhotep](../people/ptahhotep.md))
+
+Right conduct in judging, which begins with letting the injured person say everything they came to say.
+
+Related proposals:
+
+- [A leader should hear the petitioner out](../proposals/p159-ptahhotep-hearing-a-petitioner.md)
 
 [Network index](../INDEX.md)

@@ -13,7 +13,7 @@ retain the context needed to understand their claims.
 
 - [Network index](INDEX.md): browse concepts, contributors, and proposals.
 - [Next work](NEXT.md): priorities for expanding and reviewing the network.
-- [Expansion review](EXPANSION-REVIEW.md): findings from the 64-concept milestone.
+- [Expansion review](EXPANSION-REVIEW.md): findings from the 64-concept milestone and the fourth wave that followed it.
 
 ## How to read the network
 
@@ -58,10 +58,11 @@ Three starting points:
 
 ## Project status
 
-The network contains 116 proposals, 64 concept pages, 29 contributor pages,
-and 41 source records. Every concept has at least two distinct proposals;
-52 have three or more. The [milestone review](EXPANSION-REVIEW.md) records
-coverage, editorial findings, and remaining gaps. All interpretations remain
+The network contains 171 proposals, 72 concept pages, 43 contributor pages,
+and 58 source records. Every concept has at least two distinct proposals and
+draws on at least two contributors; 69 have three or more proposals. The
+[expansion review](EXPANSION-REVIEW.md) records coverage, editorial findings,
+and remaining gaps. All interpretations remain
 drafts and have not received independent scholarly review. Reader testing has
 not been conducted.
 
@@ -114,7 +115,7 @@ philosophy. See [its report](STRUCTURAL-CHECK.md).
 
 The report also counts distinct proposals and contributors for each concept.
 Use `--min-proposals-per-concept 2` to enforce the two-proposal coverage target
-for the completed [64-concept expansion](NEXT.md).
+for the completed [expansion waves](NEXT.md).
 
 To test the checker’s consistency rules and the preview’s rendering, corpus
 links, and file-change detection:

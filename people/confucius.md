@@ -18,6 +18,10 @@ The cited sayings in the Analects are attributed to Confucius.
 - [Cultivating character through government](../proposals/p024-confucius-governance.md)
 - [Helping others to develop](../proposals/p035-confucius-helping-others.md)
 - [Learning and thought need each other](../proposals/p036-confucius-learning-thought.md)
+- [Filial piety requires reverence](../proposals/p173-confucius-filial-reverence.md)
+- [Transmitting, not making](../proposals/p174-confucius-transmitter.md)
+- [Knowing what one does not know](../proposals/p175-confucius-knowing-limits.md)
+- [Friendships that help and friendships that harm](../proposals/p176-confucius-three-friendships.md)
 
 
 ## Sources

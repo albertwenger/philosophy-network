@@ -2,12 +2,12 @@
 id: "concept.virtue"
 type: "concept"
 status: "provisional"
-senses: {"aristotle": "character-directed-toward-good-choice-aristotle", "confucian": "moral-character-expressed-in-governing-confucius", "wollstonecraft": "moral-excellence-shared-across-sexes-wollstonecraft", "confucian-development": "character-that-helps-others-develop-confucius", "cultivation": "developed-moral-beginnings-mencius"}
+senses: {"aristotle": "character-directed-toward-good-choice-aristotle", "confucian": "moral-character-expressed-in-governing-confucius", "wollstonecraft": "moral-excellence-shared-across-sexes-wollstonecraft", "confucian-development": "character-that-helps-others-develop-confucius", "cultivation": "developed-moral-beginnings-mencius", "equiano": "character-that-depends-on-freedom-and-example-equiano"}
 ---
 
 # Virtue
 
-Virtue is considered through good choice, governing character, helping others develop, moral cultivation, and a standard shared by women and men.
+Virtue is considered through good choice, governing character, helping others develop, moral cultivation, a standard shared by women and men, and the freedom that good character requires.
 
 ## Character directed toward good choice ([Aristotle](../people/aristotle.md))
 
@@ -50,5 +50,13 @@ Benevolence, righteousness, propriety, and discernment developed from beginnings
 Related proposals:
 
 - [Compassion as a moral beginning](../proposals/p044-mencius-compassion.md)
+
+## Character that depends on freedom and example ([Equiano](../people/equiano.md))
+
+Honesty and fidelity as traits that enslavement undermines through fraud, cruelty, and enforced ignorance.
+
+Related proposals:
+
+- [Slavery produces the faults it then blames](../proposals/p133-equiano-slavery-and-virtue.md)
 
 [Network index](../INDEX.md)

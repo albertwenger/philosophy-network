@@ -1,4 +1,4 @@
-# Record conventions, version 0.8
+# Record conventions, version 0.9
 
 The Markdown files are the authoritative version. Records use relative links
 and stable identifiers. Links to headings must be updated when those headings
@@ -176,13 +176,22 @@ is not public domain or its status is unverified, and explain this on the Source
 page. If an edition changes, recheck the interpretation, terminology, and locators
 against that edition. No new record type or required metadata field is needed.
 
+When the cited edition is available only as a scan, compare each excerpt with
+the page images; a scan's automatic text layer is not the edition. Record on
+the Source page that the excerpts were checked or transcribed from page images,
+and note worn type, damaged words, or printing peculiarities that affect a
+quotation. Omit a damaged phrase with `[…]` instead of guessing at it. Keep an
+edition's own ellipses and parentheses, and say whose they are beneath the
+excerpt. When consecutive paragraphs are quoted, keep the paragraph break and
+do not insert an omission mark between them.
+
 ## Checks
 
 Run `python3 tools/check_network.py` from the repository root. Add `--report`
 to update the [structural report](STRUCTURAL-CHECK.md).
 
-Use `--min-proposals-per-concept 2` when checking the completed 64-concept
-milestone. Coverage counts distinct proposals across all senses of a concept;
+Use `--min-proposals-per-concept 2` when checking a completed expansion
+wave. Coverage counts distinct proposals across all senses of a concept;
 several mappings from one proposal count once. The default minimum remains one
 so a new concept can be developed incrementally. The report also counts the
 contributors behind those proposals. Counts do not establish independent

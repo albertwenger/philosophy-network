@@ -20,6 +20,9 @@ John Stuart Mill (1806–1873) was an English philosopher, economist, and politi
 - [An ultimate standard works through practical rules](../proposals/p119-mill-moral-rules-and-utility.md)
 - [Circumstances can turn expression into instigation](../proposals/p120-mill-expression-and-instigation.md)
 - [An acquired end can become part of happiness](../proposals/p127-mill-virtue-as-part-of-happiness.md)
+- [A universal rule must serve collective interest](../proposals/p168-mill-universal-rule-and-collective-interest.md)
+- [Silencing an opinion robs everyone](../proposals/p169-mill-silencing-an-opinion.md)
+- [Custom as a hindrance to improvement](../proposals/p170-mill-despotism-of-custom.md)
 
 ## Sources
 

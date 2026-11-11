@@ -2,12 +2,12 @@
 id: "concept.self"
 type: "concept"
 status: "provisional"
-senses: {"thinking": "the-thinking-subject-descartes", "aggregates": "what-one-takes-oneself-to-be-buddha", "transformation": "ones-identity-across-dream-and-waking-zhuangzi", "double-consciousness": "a-divided-self-understanding-du-bois"}
+senses: {"thinking": "the-thinking-subject-descartes", "aggregates": "what-one-takes-oneself-to-be-buddha", "transformation": "ones-identity-across-dream-and-waking-zhuangzi", "double-consciousness": "a-divided-self-understanding-du-bois", "habitual": "an-identification-formed-by-constant-use-śāntideva"}
 ---
 
 # Self
 
-What can establish one’s existence or identity, and what can unsettle one’s understanding of who one is?
+What can establish one’s existence or identity, and what can unsettle one’s understanding of who one is? One passage treats the sense of self as a habit that could be extended.
 
 ## The thinking subject ([Descartes](../people/descartes.md))
 
@@ -41,5 +41,13 @@ One’s understanding of who one is, divided by the experience of being Black an
 Related proposals:
 
 - [Double-consciousness](../proposals/p029-du-bois-double-consciousness.md)
+
+## An identification formed by constant use ([Śāntideva](../people/santideva.md))
+
+The idea of “I” as something that attaches to a body through habit and could be extended to others.
+
+Related proposals:
+
+- [The sense of “I” is a habit that can widen](../proposals/p147-santideva-habit-of-self.md)
 
 [Network index](../INDEX.md)

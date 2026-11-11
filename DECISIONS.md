@@ -1,5 +1,42 @@
 # Decisions
 
+## 2026-11-11: add a fourth wave around contributor gaps
+
+The fourth wave grew the network to 72 concepts, 171 proposals, 43 contributors,
+58 sources, and 261 senses. It was planned from the gaps recorded at the
+64-concept milestone, not from a numerical target: each of the ten concepts that
+drew on one contributor gained at least one more, and new contributors were
+chosen to deepen South Asian, Islamic, African, Indigenous, and Latin American
+thought and to add women. The [expansion review](EXPANSION-REVIEW.md#fourth-wave-2026-11-11)
+records the selection, the checks, and what remains uneven.
+
+Eight concepts were added (Testimony, Tradition, Religion, Race, Love, Wisdom,
+Friendship, Death), each only where inspected passages from at least two
+contributors supported it. A second contributor was not added where the fit was
+thematic only: Schiller's account of fragmented occupations was left out of
+Alienation, and Analects 2.17 is recorded under Knowledge, with a pointer from
+Wisdom, because the cited translation says “knowledge.”
+
+Every new proposal quotes an edition verified as public domain in the United
+States. Four editions are available only as scans; their excerpts were compared
+with or transcribed from page images, and the conventions now say how to handle
+worn type and an edition's own ellipses. Several translations are early,
+abridged, or dated (Barnett's Śāntideva, Gunn's Ptahhotep, Jamil-ur-Rehman's
+Averroes, Field's al-Ghazali, the 1930 Nyāya Sūtras); source pages say so and
+claim no review of the original languages.
+
+Passages from older texts carry period vocabulary and generalizations, including
+Mill on “the whole East,” Eastman on “the American Indian,” Cooper and Du Bois on
+the missions of races, and Schreiner's colonial comparison. The proposals report
+these in Context and limits instead of omitting the passages or smoothing the
+quotations.
+
+Two existing proposals gained one mapping each because their quoted passages
+use the sense directly; their interpretations and excerpts are unchanged. The
+four record types remain sufficient. José Martí, Sor Juana, Blyden, and Cugoano
+were considered and deferred: the first two need a decision about citing
+non-English public-domain originals, and the others a clean transcription.
+
 ## 2026-09-26: complete the 64-concept milestone
 
 Three waves grew the network to 64 concepts, 116 proposals, 29 contributors,

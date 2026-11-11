@@ -18,6 +18,8 @@ The linked passages attribute arguments to Mencius as represented in the receive
 - [Extending the concern already present](../proposals/p045-mencius-extended-concern.md)
 - [Human nature and the direction of water](../proposals/p046-mencius-water.md)
 - [Damaged capacities are not absent capacities](../proposals/p047-mencius-nourishment.md)
+- [Restraint keeps resources plentiful](../proposals/p171-mencius-timely-restraint.md)
+- [Friendship with a person’s virtue](../proposals/p172-mencius-friendship-with-virtue.md)
 
 ## Sources
 

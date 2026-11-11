@@ -2,12 +2,12 @@
 id: "concept.perception"
 type: "concept"
 status: "provisional"
-senses: {"sensation": "sensing-through-bodily-organs-plato", "understanding": "recognizing-a-body-through-understanding-descartes", "impressions": "impressions-and-ideas-hume", "participation": "direct-experience-with-a-limited-view-dōgen", "integration": "the-combination-of-sensory-information-avicenna"}
+senses: {"sensation": "sensing-through-bodily-organs-plato", "understanding": "recognizing-a-body-through-understanding-descartes", "impressions": "impressions-and-ideas-hume", "participation": "direct-experience-with-a-limited-view-dōgen", "integration": "the-combination-of-sensory-information-avicenna", "gautama": "unerring-knowledge-from-sense-contact-gautama"}
 ---
 
 # Perception
 
-These passages distinguish sensory experience, the combination of sensations, and the understanding of what is perceived.
+These passages distinguish sensory experience, the combination of sensations, the understanding of what is perceived, and perception defined as knowledge free from error.
 
 ## Sensing through bodily organs ([Plato](../people/plato.md))
 
@@ -48,5 +48,13 @@ An internal capacity that brings different senses’ information together.
 Related proposals:
 
 - [Combining what different senses disclose](../proposals/p091-avicenna-common-sense.md)
+
+## Unerring knowledge from sense contact ([Gautama](../people/gautama.md))
+
+Knowledge arising from the contact of a sense with its object that is determinate and not mistaken; an illusion is excluded by definition.
+
+Related proposals:
+
+- [Perception as knowledge from sense contact](../proposals/p142-nyaya-perception.md)
 
 [Network index](../INDEX.md)

@@ -6,7 +6,7 @@ attribution: "editorial-reconstruction"
 form: "practice"
 contributor: "person.epictetus"
 source: "source.epictetus-enchiridion"
-relations: [{"type": "uses-sense", "target": "../concepts/judgment.md#judgments-about-events-epictetus", "status": "editorial-mapping"}]
+relations: [{"type": "uses-sense", "target": "../concepts/judgment.md#judgments-about-events-epictetus", "status": "editorial-mapping"}, {"type": "uses-sense", "target": "../concepts/death.md#a-thing-made-terrible-by-our-notion-of-it-epictetus", "status": "editorial-mapping"}]
 ---
 
 # Judgment and disturbance
@@ -36,5 +36,6 @@ Passage: Section 5 in full.
 ## Concept senses
 
 - [Judgment: Judgments about events](../concepts/judgment.md#judgments-about-events-epictetus) ([Epictetus](../people/epictetus.md))
+- [Death: A thing made terrible by our notion of it](../concepts/death.md#a-thing-made-terrible-by-our-notion-of-it-epictetus) ([Epictetus](../people/epictetus.md))
 
 [Network index](../INDEX.md)

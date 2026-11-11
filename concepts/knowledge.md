@@ -2,12 +2,12 @@
 id: "concept.knowledge"
 type: "concept"
 status: "provisional"
-senses: {"practical": "knowledge-needed-for-action-aristotle", "meno": "knowledge-made-stable-by-an-account-plato", "inductive": "knowledge-gained-through-experience-hume", "reflection": "knowledge-through-reflection-on-experience-plato", "negative": "understanding-through-exclusions-maimonides", "testimony": "knowledge-conveyed-through-testimony-fricker"}
+senses: {"practical": "knowledge-needed-for-action-aristotle", "meno": "knowledge-made-stable-by-an-account-plato", "inductive": "knowledge-gained-through-experience-hume", "reflection": "knowledge-through-reflection-on-experience-plato", "negative": "understanding-through-exclusions-maimonides", "testimony": "knowledge-conveyed-through-testimony-fricker", "cumulative": "inquiry-built-on-earlier-investigators-averroes", "limits": "acknowledging-what-one-does-and-does-not-know-confucius"}
 ---
 
 # Knowledge
 
-These passages connect knowledge with practical judgment, accounts that stabilize opinion, experience and reflection, the limits of knowing God, and what people convey through testimony.
+These passages connect knowledge with practical judgment, accounts that stabilize opinion, experience and reflection, the limits of knowing God, what people convey through testimony, inquiry built on predecessors, and honesty about what one does not know.
 
 ## Knowledge needed for action ([Aristotle](../people/aristotle.md))
 
@@ -56,5 +56,21 @@ Understanding people can give one another by telling them what they know.
 Related proposals:
 
 - [Prejudice can wrong a speaker as a knower](../proposals/p088-fricker-testimony.md)
+
+## Inquiry built on earlier investigators ([Averroes](../people/averroes.md))
+
+Knowledge too extensive for one person, completed over time by examining and extending what predecessors found.
+
+Related proposals:
+
+- [Learning from earlier inquirers of any creed](../proposals/p153-averroes-earlier-inquirers.md)
+
+## Acknowledging what one does and does not know ([Confucius](../people/confucius.md))
+
+Knowledge as including an honest recognition of where one’s knowing ends.
+
+Related proposals:
+
+- [Knowing what one does not know](../proposals/p175-confucius-knowing-limits.md)
 
 [Network index](../INDEX.md)

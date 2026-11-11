@@ -16,6 +16,7 @@ Baruch Spinoza (1632–1677) was a philosopher of Portuguese Jewish origin who l
 - [Desire as directed striving](../proposals/p104-spinoza-desire-and-striving.md)
 - [Pleasure as a change in power](../proposals/p105-spinoza-pleasure-as-transition.md)
 - [Rational advantage can be shared](../proposals/p106-spinoza-common-usefulness.md)
+- [Love as pleasure with the idea of its cause](../proposals/p183-spinoza-love.md)
 
 ## Sources
 

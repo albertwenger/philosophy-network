@@ -19,6 +19,7 @@ Aristotle (384–322 BCE) was a Greek philosopher who studied with [Plato](plato
 - [Justice in distributing shared goods](../proposals/p032-aristotle-distribution.md)
 - [Correcting injury between equals](../proposals/p033-aristotle-correction.md)
 - [Equity corrects an overgeneral rule](../proposals/p034-aristotle-equity.md)
+- [Friendship for the friend’s own sake](../proposals/p177-aristotle-friendship.md)
 
 
 ## Sources

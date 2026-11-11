@@ -2,12 +2,12 @@
 id: "concept.education"
 type: "concept"
 status: "provisional"
-senses: {"habituation": "character-shaped-through-practice-aristotle", "ritual": "character-shaped-through-example-and-ritual-confucius", "rational": "the-development-of-understanding-wollstonecraft", "human-development": "the-development-of-people-and-communities-du-bois", "reflection": "learning-joined-with-thought-confucius", "nourishment": "nourishment-of-moral-capacities-mencius", "growth": "continuing-capacity-for-growth-dewey"}
+senses: {"habituation": "character-shaped-through-practice-aristotle", "ritual": "character-shaped-through-example-and-ritual-confucius", "rational": "the-development-of-understanding-wollstonecraft", "human-development": "the-development-of-people-and-communities-du-bois", "reflection": "learning-joined-with-thought-confucius", "nourishment": "nourishment-of-moral-capacities-mencius", "growth": "continuing-capacity-for-growth-dewey", "whole-person": "development-of-the-whole-person-rodó"}
 ---
 
 # Education
 
-The passages consider how education shapes character, joins learning with thought, develops understanding, and sustains further growth.
+The passages consider how education shapes character, joins learning with thought, develops understanding, sustains further growth, and forms a whole person.
 
 ## Character shaped through practice ([Aristotle](../people/aristotle.md))
 
@@ -67,5 +67,13 @@ Related proposals:
 - [Habits can keep learning alive](../proposals/p048-dewey-habit.md)
 - [Learning from what an action brings about](../proposals/p049-dewey-consequences.md)
 - [Educational aims belong within learning](../proposals/p051-dewey-aims.md)
+
+## Development of the whole person ([Rodó](../people/rodo.md))
+
+Cultivating the fullness of one’s being, with a special activity as only the basic note of a wider harmony.
+
+Related proposals:
+
+- [Education should develop the whole person](../proposals/p164-rodo-whole-person.md)
 
 [Network index](../INDEX.md)

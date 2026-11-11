@@ -2,12 +2,12 @@
 id: "concept.obligation"
 type: "concept"
 status: "provisional"
-senses: {"normative": "what-ought-to-be-done-hume", "kant": "a-requirement-of-universal-law-kant", "rights": "duties-inseparable-from-rights-wollstonecraft", "communal-duty": "requirements-grounded-in-shared-humanity-gyekye"}
+senses: {"normative": "what-ought-to-be-done-hume", "kant": "a-requirement-of-universal-law-kant", "rights": "duties-inseparable-from-rights-wollstonecraft", "communal-duty": "requirements-grounded-in-shared-humanity-gyekye", "claims": "competing-claims-of-family-and-society-addams"}
 ---
 
 # Obligation
 
-The passages explore moral requirements through argument, universal law, rights, and shared humanity.
+The passages explore moral requirements through argument, universal law, rights, shared humanity, and the competing claims of family and society.
 
 ## What ought to be done ([Hume](../people/hume.md))
 
@@ -43,5 +43,13 @@ Duties including aid in distress, extending beyond negotiated exchange.
 Related proposals:
 
 - [Shared humanity creates duties](../proposals/p054-gyekye-duties.md)
+
+## Competing claims of family and society ([Addams](../people/addams.md))
+
+Moral demands from family and from the wider society, each with a real basis, that must be adjusted to one another.
+
+Related proposals:
+
+- [Family claims and social claims can both be legitimate](../proposals/p163-addams-family-and-social-claims.md)
 
 [Network index](../INDEX.md)
